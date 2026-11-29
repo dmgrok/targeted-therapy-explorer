@@ -1,7 +1,7 @@
 {
   "biomarker_id": "MSI-H-dMMR",
-  "generated_at": "2026-11-25T09:39:33+01:00",
-  "source_hash": "47761939a8e7a06e1bcc7d2c091f41dccab6a162bca53b50007060a130f853ca",
+  "generated_at": "2026-11-29T15:43:51+01:00",
+  "source_hash": "f4b926688c8c0b9fb8b5076d8b6003fd84a0785bbec0b040ea22f31680c10898",
   "intro": {
     "what": [
       "MSI-H and dMMR are test findings about how a tumour repairs its DNA.",
@@ -155,11 +155,11 @@
     {
       "id": "therapy:Durvalumab",
       "category": "mainstream",
-      "text": "Durvalumab (IMFINZI): a drug named on the FDA label in this snapshot. Approved for cancer of the womb with an MSI-H or dMMR finding.",
+      "text": "Durvalumab: a drug named on the FDA label in this snapshot. Approved for a use named on the FDA label. Authorised in Europe since 2018.",
       "sources": [
         {
           "id": "therapy:MSI-H-dMMR:Durvalumab",
-          "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=8baba4ea-2855-42fa-9bd9-5a7548d4cec3",
+          "url": "https://www.fda.gov/drugs/science-and-research-drugs/table-pharmacogenomic-biomarkers-drug-labeling",
           "label": "FDA drug label / EMA record"
         }
       ]

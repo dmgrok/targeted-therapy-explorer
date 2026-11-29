@@ -1,7 +1,7 @@
 {
   "biomarker_id": "HER2",
-  "generated_at": "2026-11-25T09:39:33+01:00",
-  "source_hash": "1e21fad84af908c50b61c694a249a877a3a4526df4d6cf8c7a0c40aac5a9ef5d",
+  "generated_at": "2026-11-29T15:43:51+01:00",
+  "source_hash": "a509a8342c8b08c10491f4dd2cbaa53403954f1f843fffc189eb0cc36d81f673",
   "intro": {
     "what": [
       "HER2, also called ERBB2, is a gene.",
@@ -441,18 +441,6 @@
       ]
     },
     {
-      "id": "trial:NCT03418961",
-      "category": "trials",
-      "text": "NCT03418961: S1501 Dual Observational and Randomized Cohort Study of Patients With Metastatic HER-2+ Breast Cancer…. A recruiting study (phase 3). Sites in 4 countries.",
-      "sources": [
-        {
-          "id": "trial:NCT03418961",
-          "url": "https://clinicaltrials.gov/study/NCT03418961",
-          "label": "ClinicalTrials.gov"
-        }
-      ]
-    },
-    {
       "id": "trial:NCT04585958",
       "category": "trials",
       "text": "NCT04585958: Testing the Combination of DS-8201a and Olaparib in HER2-Expressing Cancers With Expansion in Patients…. A recruiting study (phase 1). Sites in 1 country.",
@@ -496,6 +484,18 @@
         {
           "id": "trial:NCT05372614",
           "url": "https://clinicaltrials.gov/study/NCT05372614",
+          "label": "ClinicalTrials.gov"
+        }
+      ]
+    },
+    {
+      "id": "trial:NCT05582499",
+      "category": "trials",
+      "text": "NCT05582499: Fudan University Shanghai Cancer Center Breast Cancer Precision Platform Series Study- Neoadjuvant Therapy. A recruiting study (phase 2). Sites in 1 country.",
+      "sources": [
+        {
+          "id": "trial:NCT05582499",
+          "url": "https://clinicaltrials.gov/study/NCT05582499",
           "label": "ClinicalTrials.gov"
         }
       ]
@@ -621,18 +621,6 @@
       ]
     },
     {
-      "id": "trial:NCT06589830",
-      "category": "trials",
-      "text": "NCT06589830: TL938 and Trastuzumab for Patients With HER2-positive Metastatic Colorectal Cancer. A recruiting study (phase 2). Sites in 1 country.",
-      "sources": [
-        {
-          "id": "trial:NCT06589830",
-          "url": "https://clinicaltrials.gov/study/NCT06589830",
-          "label": "ClinicalTrials.gov"
-        }
-      ]
-    },
-    {
       "id": "trial:NCT06660511",
       "category": "trials",
       "text": "NCT06660511: Exploratory Study on the Safety and Efficacy of Disitamab Vedotin in Combination With Anlotinib…. A recruiting study (early phase 1). Sites in 1 country.",
@@ -688,6 +676,18 @@
         {
           "id": "trial:NCT06827236",
           "url": "https://clinicaltrials.gov/study/NCT06827236",
+          "label": "ClinicalTrials.gov"
+        }
+      ]
+    },
+    {
+      "id": "trial:NCT06958627",
+      "category": "trials",
+      "text": "NCT06958627: The Impact of Intelligent Patient Management Model on Medication Adherence of Pyrotinib Compared to…. A recruiting study (phase 2 / phase 3). Sites in 1 country.",
+      "sources": [
+        {
+          "id": "trial:NCT06958627",
+          "url": "https://clinicaltrials.gov/study/NCT06958627",
           "label": "ClinicalTrials.gov"
         }
       ]
@@ -825,18 +825,6 @@
       ]
     },
     {
-      "id": "trial:NCT07551362",
-      "category": "trials",
-      "text": "NCT07551362: Dual-target CLDN18.2/HER2 CAR-NK Cells for Advanced Gastric/GEJ Cancer. A recruiting study (phase 1 / phase 2). Sites in 1 country.",
-      "sources": [
-        {
-          "id": "trial:NCT07551362",
-          "url": "https://clinicaltrials.gov/study/NCT07551362",
-          "label": "ClinicalTrials.gov"
-        }
-      ]
-    },
-    {
       "id": "trial:NCT07619534",
       "category": "trials",
       "text": "NCT07619534: Collection of CSF Samples From Participants With Metastatic Triple Negative Breast Cancer (TNBC) and…. A recruiting study. Sites in 1 country.",
@@ -844,18 +832,6 @@
         {
           "id": "trial:NCT07619534",
           "url": "https://clinicaltrials.gov/study/NCT07619534",
-          "label": "ClinicalTrials.gov"
-        }
-      ]
-    },
-    {
-      "id": "trial:NCT07622940",
-      "category": "trials",
-      "text": "NCT07622940: Dual-Target CLDN18.2/HER2 CAR-NK Cells for Advanced Esophageal Adenocarcinoma. A recruiting study (phase 1 / phase 2). Sites in 1 country.",
-      "sources": [
-        {
-          "id": "trial:NCT07622940",
-          "url": "https://clinicaltrials.gov/study/NCT07622940",
           "label": "ClinicalTrials.gov"
         }
       ]

@@ -1,7 +1,7 @@
 {
   "biomarker_id": "EGFR",
-  "generated_at": "2026-11-25T09:39:33+01:00",
-  "source_hash": "7eea0d71ac11444ae3363028376f6a0df85d088b11901c1b5f3728b55c13214c",
+  "generated_at": "2026-11-29T15:43:51+01:00",
+  "source_hash": "ef1fa54a13ba011c7ba14677e8569a3132263f1763c6185dbfdc124d1e6c7765",
   "intro": {
     "what": [
       "EGFR is a gene.",
@@ -405,18 +405,6 @@
       ]
     },
     {
-      "id": "trial:NCT02861898",
-      "category": "trials",
-      "text": "NCT02861898: Super-selective Intra-arterial Repeated Infusion of Cetuximab for the Treatment of Newly Diagnosed Glioblastoma. A recruiting study (phase 1 / phase 2). Sites in 1 country.",
-      "sources": [
-        {
-          "id": "trial:NCT02861898",
-          "url": "https://clinicaltrials.gov/study/NCT02861898",
-          "label": "ClinicalTrials.gov"
-        }
-      ]
-    },
-    {
       "id": "trial:NCT03191149",
       "category": "trials",
       "text": "NCT03191149: Testing Osimertinib as a Treatment for Lung Cancers With an EGFR Exon 20 Change. A recruiting study (phase 2). Sites in 1 country.",
@@ -453,6 +441,18 @@
       ]
     },
     {
+      "id": "trial:NCT05142189",
+      "category": "trials",
+      "text": "NCT05142189: Clinical Trial Evaluating the Safety, Tolerability and Preliminary Efficacy of BNT116 Alone and in…. A recruiting study (phase 1). Sites in 8 countries.",
+      "sources": [
+        {
+          "id": "trial:NCT05142189",
+          "url": "https://clinicaltrials.gov/study/NCT05142189",
+          "label": "ClinicalTrials.gov"
+        }
+      ]
+    },
+    {
       "id": "trial:NCT05168566",
       "category": "trials",
       "text": "NCT05168566: Study to Evaluate Sutetinib Maleate Capsule in Locally Advanced or Metastatic Non-small Cell Lung Cancer. A recruiting study (phase 2). Sites in 3 countries.",
@@ -472,30 +472,6 @@
         {
           "id": "trial:NCT05256290",
           "url": "https://clinicaltrials.gov/study/NCT05256290",
-          "label": "ClinicalTrials.gov"
-        }
-      ]
-    },
-    {
-      "id": "trial:NCT05748093",
-      "category": "trials",
-      "text": "NCT05748093: Improving Osimertinib Exposure and Cost-effectiveness Using Pharmacokinetic Boosting With Cobicistat. A recruiting study (phase 4). Sites in 1 country.",
-      "sources": [
-        {
-          "id": "trial:NCT05748093",
-          "url": "https://clinicaltrials.gov/study/NCT05748093",
-          "label": "ClinicalTrials.gov"
-        }
-      ]
-    },
-    {
-      "id": "trial:NCT06716580",
-      "category": "trials",
-      "text": "NCT06716580: EQUAL: EGFR ctDNA QUantative Assessment for Lung Cancer Screening in Asian and Latinx Populations. A recruiting study (NA). Sites in 1 country.",
-      "sources": [
-        {
-          "id": "trial:NCT06716580",
-          "url": "https://clinicaltrials.gov/study/NCT06716580",
           "label": "ClinicalTrials.gov"
         }
       ]
@@ -549,13 +525,13 @@
       ]
     },
     {
-      "id": "trial:NCT07111520",
+      "id": "trial:NCT07209241",
       "category": "trials",
-      "text": "NCT07111520: A Clinical Trial to Test if an Investigational Combination Therapy With BNT326 and BNT327…. A recruiting study (phase 1 / phase 2). Sites in 10 countries.",
+      "text": "NCT07209241: Different Approaches for CART-EGFR-IL13Ra2 Dosing in Recurrent GBM. A recruiting study (phase 1). Sites in 1 country.",
       "sources": [
         {
-          "id": "trial:NCT07111520",
-          "url": "https://clinicaltrials.gov/study/NCT07111520",
+          "id": "trial:NCT07209241",
+          "url": "https://clinicaltrials.gov/study/NCT07209241",
           "label": "ClinicalTrials.gov"
         }
       ]
@@ -652,18 +628,6 @@
         {
           "id": "trial:NCT07708961",
           "url": "https://clinicaltrials.gov/study/NCT07708961",
-          "label": "ClinicalTrials.gov"
-        }
-      ]
-    },
-    {
-      "id": "trial:NCT07933055",
-      "category": "trials",
-      "text": "NCT07933055: Phase 1b/2 to Evaluate the Safety, Tolerability, and Efficacy of TXN10128 in Combination With…. A recruiting study (phase 1 / phase 2). Sites in 1 country.",
-      "sources": [
-        {
-          "id": "trial:NCT07933055",
-          "url": "https://clinicaltrials.gov/study/NCT07933055",
           "label": "ClinicalTrials.gov"
         }
       ]

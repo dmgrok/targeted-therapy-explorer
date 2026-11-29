@@ -1,7 +1,7 @@
 {
   "biomarker_id": "BRAF-V600E",
-  "generated_at": "2026-11-25T09:39:33+01:00",
-  "source_hash": "cf41691a2284a9bef0194fbb5889bdeb7febdd8838080209fcad503a9445010c",
+  "generated_at": "2026-11-29T15:43:51+01:00",
+  "source_hash": "0fcbfd4eaf48c40e5e40ddec6f2785fa7b6598b5d08eefa6ed688742229d28e0",
   "intro": {
     "what": [
       "BRAF V600E is a change in the BRAF gene.",
