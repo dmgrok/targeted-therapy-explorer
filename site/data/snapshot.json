@@ -1,20 +1,20 @@
 {
-  "snapshotDate": "2026-11-25",
+  "snapshotDate": "2026-11-29",
   "clinicalTrials": {
     "apiVersion": "2.0.5",
-    "dataTimestamp": "2026-11-24T10:00:04"
+    "dataTimestamp": "2026-11-27T10:00:05"
   },
   "counts": {
     "biomarkers": 7,
     "therapies": 53,
     "therapiesAll": 104,
-    "trials": 265,
+    "trials": 260,
     "trialsAll": 523,
-    "civicAssertions": 69,
+    "civicAssertions": 70,
     "literature": 35,
     "fdaPgxRows": 692,
     "fdaCdxRows": 244,
     "emaRows": 2365,
-    "openfdaLabels": 73
+    "openfdaLabels": 72
   }
 }
