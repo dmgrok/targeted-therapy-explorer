@@ -1,7 +1,7 @@
 {
   "biomarker_id": "BRAF-V600E",
-  "generated_at": "2026-11-25T09:39:33+01:00",
-  "source_hash": "cf41691a2284a9bef0194fbb5889bdeb7febdd8838080209fcad503a9445010c",
+  "generated_at": "2026-12-06T15:51:51+01:00",
+  "source_hash": "5b201aa2de97e1769f0e5391c12be4f83f6668efcdaee2daaf329b823e8f9a5e",
   "intro": {
     "what": [
       "BRAF V600E is a change in the BRAF gene.",
@@ -381,18 +381,6 @@
       ]
     },
     {
-      "id": "trial:NCT04741997",
-      "category": "trials",
-      "text": "NCT04741997: Adjuvant Therapy Based on Pathologic Response After Neoadjuvant Encorafenib Binimetinib in Melanoma. A recruiting study (early phase 1). Sites in 1 country.",
-      "sources": [
-        {
-          "id": "trial:NCT04741997",
-          "url": "https://clinicaltrials.gov/study/NCT04741997",
-          "label": "ClinicalTrials.gov"
-        }
-      ]
-    },
-    {
       "id": "trial:NCT04903119",
       "category": "trials",
       "text": "NCT04903119: Nilotinib Plus Dabrafenib/Trametinib or Encorafenib/Binimetinib in Metastatic Melanoma. A recruiting study (phase 1). Sites in 1 country.",
@@ -484,18 +472,6 @@
         {
           "id": "trial:NCT05868629",
           "url": "https://clinicaltrials.gov/study/NCT05868629",
-          "label": "ClinicalTrials.gov"
-        }
-      ]
-    },
-    {
-      "id": "trial:NCT05940311",
-      "category": "trials",
-      "text": "NCT05940311: Versatile Ampification Single-Molecule Detection in Liquid Biopsy. A recruiting study. Sites in 1 country.",
-      "sources": [
-        {
-          "id": "trial:NCT05940311",
-          "url": "https://clinicaltrials.gov/study/NCT05940311",
           "label": "ClinicalTrials.gov"
         }
       ]

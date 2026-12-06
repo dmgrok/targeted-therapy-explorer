@@ -1,7 +1,7 @@
 {
   "biomarker_id": "MSI-H-dMMR",
-  "generated_at": "2026-11-25T09:39:33+01:00",
-  "source_hash": "47761939a8e7a06e1bcc7d2c091f41dccab6a162bca53b50007060a130f853ca",
+  "generated_at": "2026-12-06T15:51:51+01:00",
+  "source_hash": "8b0ca1e8950386cedd15fff9d6617c5db0445fc97a146656461e6edb1d2a22cc",
   "intro": {
     "what": [
       "MSI-H and dMMR are test findings about how a tumour repairs its DNA.",
@@ -333,6 +333,18 @@
       ]
     },
     {
+      "id": "trial:NCT05584670",
+      "category": "trials",
+      "text": "NCT05584670: A First-in-human, Dose Escalation and Dose Expansion Study of SAR445877 in Adult Participants With…. A recruiting study (phase 1 / phase 2). Sites in 6 countries.",
+      "sources": [
+        {
+          "id": "trial:NCT05584670",
+          "url": "https://clinicaltrials.gov/study/NCT05584670",
+          "label": "ClinicalTrials.gov"
+        }
+      ]
+    },
+    {
       "id": "trial:NCT05592626",
       "category": "trials",
       "text": "NCT05592626: a Selective T Cell Receptor (TCR) Targeting, Bifunctional Antibody-fusion Molecule STAR0602 in Participants With…. A recruiting study (phase 1 / phase 2). Sites in 4 countries.",
@@ -340,6 +352,18 @@
         {
           "id": "trial:NCT05592626",
           "url": "https://clinicaltrials.gov/study/NCT05592626",
+          "label": "ClinicalTrials.gov"
+        }
+      ]
+    },
+    {
+      "id": "trial:NCT05770102",
+      "category": "trials",
+      "text": "NCT05770102: DETERMINE Trial Treatment Arm 02: Atezolizumab in Adult, Paediatric and Teenage/Young Adult Patients With…. A recruiting study (phase 2 / phase 3). Sites in 1 country.",
+      "sources": [
+        {
+          "id": "trial:NCT05770102",
+          "url": "https://clinicaltrials.gov/study/NCT05770102",
           "label": "ClinicalTrials.gov"
         }
       ]
@@ -640,18 +664,6 @@
         {
           "id": "trial:NCT07562347",
           "url": "https://clinicaltrials.gov/study/NCT07562347",
-          "label": "ClinicalTrials.gov"
-        }
-      ]
-    },
-    {
-      "id": "trial:NCT07775950",
-      "category": "trials",
-      "text": "NCT07775950: Research on Colorectal Cancer Recurrence Monitoring and Individualized Treatment Based on MRD. A recruiting study (NA). Sites in 1 country.",
-      "sources": [
-        {
-          "id": "trial:NCT07775950",
-          "url": "https://clinicaltrials.gov/study/NCT07775950",
           "label": "ClinicalTrials.gov"
         }
       ]
