@@ -1,7 +1,7 @@
 {
   "biomarker_id": "NTRK",
-  "generated_at": "2026-11-25T09:39:33+01:00",
-  "source_hash": "d846b6598c07ff7423520159879c4ef3acdee7aa555d9dd70c9ae4d004a94277",
+  "generated_at": "2026-12-06T15:51:51+01:00",
+  "source_hash": "02f8edcc2a1d47c1b185cb3a5bc740d8057743a0cd8e141dd8ea78b4a6cf1d68",
   "intro": {
     "what": [
       "NTRK is a group of three genes: NTRK1, NTRK2 and NTRK3.",
@@ -78,11 +78,11 @@
     {
       "id": "therapy:Entrectinib",
       "category": "mainstream",
-      "text": "Entrectinib (Rozlytrek): a drug that blocks the NTRK signal. Approved for advanced lung cancer with an NTRK fusion. Authorised in Europe since 2020.",
+      "text": "Entrectinib: a drug named on the FDA label in this snapshot. Approved for a use named on the FDA label. Authorised in Europe since 2020.",
       "sources": [
         {
           "id": "therapy:NTRK:Entrectinib",
-          "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=c7c71b0c-2549-4495-86b6-c2807fa54908",
+          "url": "https://www.fda.gov/drugs/science-and-research-drugs/table-pharmacogenomic-biomarkers-drug-labeling",
           "label": "FDA drug label / EMA record"
         }
       ]
@@ -287,6 +287,18 @@
         {
           "id": "trial:NCT07394374",
           "url": "https://clinicaltrials.gov/study/NCT07394374",
+          "label": "ClinicalTrials.gov"
+        }
+      ]
+    },
+    {
+      "id": "trial:NCT07599007",
+      "category": "trials",
+      "text": "NCT07599007: Repotrectinib Post-Marketing Surveillance in Korean Patients With ROS1-Positive Non-Small Cell Lung Cancer (NSCLC) or…. A recruiting study. Sites in 1 country.",
+      "sources": [
+        {
+          "id": "trial:NCT07599007",
+          "url": "https://clinicaltrials.gov/study/NCT07599007",
           "label": "ClinicalTrials.gov"
         }
       ]

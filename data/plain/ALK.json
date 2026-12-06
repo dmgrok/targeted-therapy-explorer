@@ -1,7 +1,7 @@
 {
   "biomarker_id": "ALK",
-  "generated_at": "2026-11-25T09:39:33+01:00",
-  "source_hash": "ff250087579afe6d3f3f8f81cc65c1591344cfab58c911c4d6d6e732edad782a",
+  "generated_at": "2026-12-06T15:51:51+01:00",
+  "source_hash": "c8caf8965311feac37672a349072bf898597c33eea23efd3af418c99d3f9545c",
   "intro": {
     "what": [
       "ALK is a gene.",
@@ -604,6 +604,18 @@
         {
           "id": "trial:NCT06862869",
           "url": "https://clinicaltrials.gov/study/NCT06862869",
+          "label": "ClinicalTrials.gov"
+        }
+      ]
+    },
+    {
+      "id": "trial:NCT06892548",
+      "category": "trials",
+      "text": "NCT06892548: A Clinical Study to Investigate the Efficacy and Safety of an Investigational Combination Therapy…. A recruiting study (phase 1 / phase 2). Sites in 10 countries.",
+      "sources": [
+        {
+          "id": "trial:NCT06892548",
+          "url": "https://clinicaltrials.gov/study/NCT06892548",
           "label": "ClinicalTrials.gov"
         }
       ]

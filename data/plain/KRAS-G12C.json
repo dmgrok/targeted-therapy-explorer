@@ -1,7 +1,7 @@
 {
   "biomarker_id": "KRAS-G12C",
-  "generated_at": "2026-11-25T09:39:33+01:00",
-  "source_hash": "adab4e75d84dcbf60db04ebe6732b66893e66bc10261e7cd34c8b94c23f3bf3e",
+  "generated_at": "2026-12-06T15:51:51+01:00",
+  "source_hash": "2a4240e32da1d350082ac24f092aa91e90f1e929a6ad31ed671ff46fb57e99bd",
   "intro": {
     "what": [
       "KRAS G12C is a change in the KRAS gene, which belongs to a family of genes called RAS.",
@@ -513,6 +513,18 @@
       ]
     },
     {
+      "id": "trial:NCT06645236",
+      "category": "trials",
+      "text": "NCT06645236: DHF-20-1839-2: Clinical Performance Study Protocol for Therascreen® KRAS RGQ PCR Kit. A recruiting study (NA). Sites in 1 country.",
+      "sources": [
+        {
+          "id": "trial:NCT06645236",
+          "url": "https://clinicaltrials.gov/study/NCT06645236",
+          "label": "ClinicalTrials.gov"
+        }
+      ]
+    },
+    {
       "id": "trial:NCT06659341",
       "category": "trials",
       "text": "NCT06659341: BAY3498264 Given Together With Sotorasib in Participants Who Have Advanced Solid Cancers With Specific…. A recruiting study (phase 1). Sites in 5 countries.",
@@ -664,18 +676,6 @@
         {
           "id": "trial:NCT07190248",
           "url": "https://clinicaltrials.gov/study/NCT07190248",
-          "label": "ClinicalTrials.gov"
-        }
-      ]
-    },
-    {
-      "id": "trial:NCT07198841",
-      "category": "trials",
-      "text": "NCT07198841: IBI351 Plus Cetuximab β in Untreated Advanced Non-small Cell Lung Cancer With KRAS G12C Mutation. A recruiting study (phase 2). Sites in 1 country.",
-      "sources": [
-        {
-          "id": "trial:NCT07198841",
-          "url": "https://clinicaltrials.gov/study/NCT07198841",
           "label": "ClinicalTrials.gov"
         }
       ]
