@@ -1,7 +1,7 @@
 {
   "biomarker_id": "EGFR",
-  "generated_at": "2026-12-06T15:51:51+01:00",
-  "source_hash": "2fdfa584a8c15146677ff2b1c2f1babb4005ac79818efea0eb2f902eeaae857c",
+  "generated_at": "2026-12-13T21:35:45+01:00",
+  "source_hash": "c0959fbdb01cda903840cdff60bca135637ab1b0fb06d3300a1fae6a4f0b2b12",
   "intro": {
     "what": [
       "EGFR is a gene.",
@@ -429,13 +429,25 @@
       ]
     },
     {
-      "id": "trial:NCT05142189",
+      "id": "trial:NCT04410796",
       "category": "trials",
-      "text": "NCT05142189: Clinical Trial Evaluating the Safety, Tolerability and Preliminary Efficacy of BNT116 Alone and in…. A recruiting study (phase 1). Sites in 8 countries.",
+      "text": "NCT04410796: Osimertinib Alone or With Chemotherapy for EGFR-Mutant Lung Cancers. A recruiting study (phase 2). Sites in 1 country.",
       "sources": [
         {
-          "id": "trial:NCT05142189",
-          "url": "https://clinicaltrials.gov/study/NCT05142189",
+          "id": "trial:NCT04410796",
+          "url": "https://clinicaltrials.gov/study/NCT04410796",
+          "label": "ClinicalTrials.gov"
+        }
+      ]
+    },
+    {
+      "id": "trial:NCT05099172",
+      "category": "trials",
+      "text": "NCT05099172: First in Human Study of BAY2927088 in Participants Who Have Advanced Non-small Cell Lung…. A recruiting study (phase 1 / phase 2). Sites in 16 countries.",
+      "sources": [
+        {
+          "id": "trial:NCT05099172",
+          "url": "https://clinicaltrials.gov/study/NCT05099172",
           "label": "ClinicalTrials.gov"
         }
       ]
@@ -453,13 +465,25 @@
       ]
     },
     {
-      "id": "trial:NCT06868485",
+      "id": "trial:NCT05587439",
       "category": "trials",
-      "text": "NCT06868485: A Study to Assess the Efficacy of WSD0922-FU in Patients With C797S+ Advanced Non-small…. A recruiting study (phase 2). Sites in 3 countries.",
+      "text": "NCT05587439: Investigating Hereditary Risk In Thoracic Cancers (INHERIT). A recruiting study. Sites in 1 country.",
       "sources": [
         {
-          "id": "trial:NCT06868485",
-          "url": "https://clinicaltrials.gov/study/NCT06868485",
+          "id": "trial:NCT05587439",
+          "url": "https://clinicaltrials.gov/study/NCT05587439",
+          "label": "ClinicalTrials.gov"
+        }
+      ]
+    },
+    {
+      "id": "trial:NCT06296745",
+      "category": "trials",
+      "text": "NCT06296745: Intrathecal Pemetrexed for Leptomeningeal Metastasis From Lung Adenocarcinoma That Progressed After Osimertinib.. A recruiting study (phase 2). Sites in 1 country.",
+      "sources": [
+        {
+          "id": "trial:NCT06296745",
+          "url": "https://clinicaltrials.gov/study/NCT06296745",
           "label": "ClinicalTrials.gov"
         }
       ]
@@ -477,13 +501,13 @@
       ]
     },
     {
-      "id": "trial:NCT06934889",
+      "id": "trial:NCT07005102",
       "category": "trials",
-      "text": "NCT06934889: ABBV-637 or ABBV-155 With ERAS-801 for People With Glioblastoma. A recruiting study (phase 1). Sites in 1 country.",
+      "text": "NCT07005102: A Study to Assess Adverse Events, Change in Disease Activity of Intravenous Telisotuzumab Adizutecan…. A recruiting study (phase 2 / phase 3). Sites in 13 countries.",
       "sources": [
         {
-          "id": "trial:NCT06934889",
-          "url": "https://clinicaltrials.gov/study/NCT06934889",
+          "id": "trial:NCT07005102",
+          "url": "https://clinicaltrials.gov/study/NCT07005102",
           "label": "ClinicalTrials.gov"
         }
       ]
@@ -501,6 +525,30 @@
       ]
     },
     {
+      "id": "trial:NCT07111520",
+      "category": "trials",
+      "text": "NCT07111520: A Clinical Trial to Test if an Investigational Combination Therapy With BNT326 and BNT327…. A recruiting study (phase 1 / phase 2). Sites in 10 countries.",
+      "sources": [
+        {
+          "id": "trial:NCT07111520",
+          "url": "https://clinicaltrials.gov/study/NCT07111520",
+          "label": "ClinicalTrials.gov"
+        }
+      ]
+    },
+    {
+      "id": "trial:NCT07128199",
+      "category": "trials",
+      "text": "NCT07128199: A Study to Assess Zipalertinib Versus Placebo in Participants With Early Stage NSCLC With…. A recruiting study (phase 3). Sites in 24 countries.",
+      "sources": [
+        {
+          "id": "trial:NCT07128199",
+          "url": "https://clinicaltrials.gov/study/NCT07128199",
+          "label": "ClinicalTrials.gov"
+        }
+      ]
+    },
+    {
       "id": "trial:NCT07185997",
       "category": "trials",
       "text": "NCT07185997: Study to Evaluate Efficacy and Safety of Firmonertinib Compared With Investigator's Choice of EGFR…. A recruiting study (phase 3). Sites in 17 countries.",
@@ -513,73 +561,13 @@
       ]
     },
     {
-      "id": "trial:NCT07209241",
-      "category": "trials",
-      "text": "NCT07209241: Different Approaches for CART-EGFR-IL13Ra2 Dosing in Recurrent GBM. A recruiting study (phase 1). Sites in 1 country.",
-      "sources": [
-        {
-          "id": "trial:NCT07209241",
-          "url": "https://clinicaltrials.gov/study/NCT07209241",
-          "label": "ClinicalTrials.gov"
-        }
-      ]
-    },
-    {
-      "id": "trial:NCT07229339",
-      "category": "trials",
-      "text": "NCT07229339: Zipalertinib for the Treatment of Resectable, Stage IB-IIIB, Non-Small Cell Lung Cancer. A recruiting study (phase 2). Sites in 1 country.",
-      "sources": [
-        {
-          "id": "trial:NCT07229339",
-          "url": "https://clinicaltrials.gov/study/NCT07229339",
-          "label": "ClinicalTrials.gov"
-        }
-      ]
-    },
-    {
-      "id": "trial:NCT07230691",
-      "category": "trials",
-      "text": "NCT07230691: Clinical Outcomes in Participants With EGFR Mutated Advanced Non-Small Cell Lung Cancer (NSCLC) in…. A recruiting study. Sites in 8 countries.",
-      "sources": [
-        {
-          "id": "trial:NCT07230691",
-          "url": "https://clinicaltrials.gov/study/NCT07230691",
-          "label": "ClinicalTrials.gov"
-        }
-      ]
-    },
-    {
       "id": "trial:NCT07476287",
       "category": "trials",
-      "text": "NCT07476287: Symbiotic-Lung-14: A Study to Learn About the Study Medicine Called PF08634404 in Combination With…. A recruiting study (phase 2). Sites in 12 countries.",
+      "text": "NCT07476287: Symbiotic-Lung-14: A Study to Learn About the Study Medicine Called PF08634404 in Combination With…. A recruiting study (phase 2). Sites in 13 countries.",
       "sources": [
         {
           "id": "trial:NCT07476287",
           "url": "https://clinicaltrials.gov/study/NCT07476287",
-          "label": "ClinicalTrials.gov"
-        }
-      ]
-    },
-    {
-      "id": "trial:NCT07586202",
-      "category": "trials",
-      "text": "NCT07586202: Neoadjuvant Amivantamab With Either Lazertinib or Chemotherapy in Participants With Resectable EGFR-Mutated NSCLC. A recruiting study (phase 2). Sites in 6 countries.",
-      "sources": [
-        {
-          "id": "trial:NCT07586202",
-          "url": "https://clinicaltrials.gov/study/NCT07586202",
-          "label": "ClinicalTrials.gov"
-        }
-      ]
-    },
-    {
-      "id": "trial:NCT07593248",
-      "category": "trials",
-      "text": "NCT07593248: Real-World Outcomes of Resected EGFR-Mutated NSCLC Patients Treated With Adjuvant EGFR-TKI in China. A recruiting study. Sites in 1 country.",
-      "sources": [
-        {
-          "id": "trial:NCT07593248",
-          "url": "https://clinicaltrials.gov/study/NCT07593248",
           "label": "ClinicalTrials.gov"
         }
       ]
@@ -597,13 +585,13 @@
       ]
     },
     {
-      "id": "trial:NCT07699328",
+      "id": "trial:NCT07854509",
       "category": "trials",
-      "text": "NCT07699328: VRN110755 in Patients With EGFR-Mutant Non-Small Cell Lung Cancer. A recruiting study (phase 1 / phase 2). Sites in 10 countries.",
+      "text": "NCT07854509: SKB264 + SKB118 in Nsq-NSCLC After EGFR-TKI Failure. A recruiting study (phase 2). Sites in 1 country.",
       "sources": [
         {
-          "id": "trial:NCT07699328",
-          "url": "https://clinicaltrials.gov/study/NCT07699328",
+          "id": "trial:NCT07854509",
+          "url": "https://clinicaltrials.gov/study/NCT07854509",
           "label": "ClinicalTrials.gov"
         }
       ]
@@ -621,13 +609,13 @@
       ]
     },
     {
-      "id": "trial:NCT07955363",
+      "id": "trial:NCT07948408",
       "category": "trials",
-      "text": "NCT07955363: Ivonescimab Combined With Chemotherapy and Third-generation Epidermal Growth Factor Receptor Tyrosine Kinase Inhibitor (EGFR-TKIs)…. A recruiting study (phase 2). Sites in 1 country.",
+      "text": "NCT07948408: WSD0922-FU Versus Chemotherapy In Patients With C797S+ Advanced Non-small Cell Lung Cancer. A recruiting study (phase 3). Sites in 1 country.",
       "sources": [
         {
-          "id": "trial:NCT07955363",
-          "url": "https://clinicaltrials.gov/study/NCT07955363",
+          "id": "trial:NCT07948408",
+          "url": "https://clinicaltrials.gov/study/NCT07948408",
           "label": "ClinicalTrials.gov"
         }
       ]
