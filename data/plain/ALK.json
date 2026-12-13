@@ -1,7 +1,7 @@
 {
   "biomarker_id": "ALK",
-  "generated_at": "2026-12-06T15:51:51+01:00",
-  "source_hash": "c8caf8965311feac37672a349072bf898597c33eea23efd3af418c99d3f9545c",
+  "generated_at": "2026-12-13T21:35:45+01:00",
+  "source_hash": "4ebbe466aea062c020db2b77362d48de74a9ba007d129c552ab7b380357ceca5",
   "intro": {
     "what": [
       "ALK is a gene.",
@@ -155,7 +155,7 @@
     {
       "id": "therapy:Ensartinib",
       "category": "mainstream",
-      "text": "Ensartinib (ENSACOVE): a drug that blocks the ALK signal. Approved for advanced lung cancer with an ALK change.",
+      "text": "Ensartinib (ENSACOVE): a drug that blocks the ALK signal. Approved for advanced lung cancer with an ALK change. Authorised in Europe since 2026.",
       "sources": [
         {
           "id": "therapy:ALK:Ensartinib",

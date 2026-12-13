@@ -1,7 +1,7 @@
 {
   "biomarker_id": "NTRK",
-  "generated_at": "2026-12-06T15:51:51+01:00",
-  "source_hash": "02f8edcc2a1d47c1b185cb3a5bc740d8057743a0cd8e141dd8ea78b4a6cf1d68",
+  "generated_at": "2026-12-13T21:35:45+01:00",
+  "source_hash": "df781b172901e0b3d6fd53434b5d1cced3d5dacb7d7012647a0714de9537b731",
   "intro": {
     "what": [
       "NTRK is a group of three genes: NTRK1, NTRK2 and NTRK3.",
@@ -78,11 +78,11 @@
     {
       "id": "therapy:Entrectinib",
       "category": "mainstream",
-      "text": "Entrectinib: a drug named on the FDA label in this snapshot. Approved for a use named on the FDA label. Authorised in Europe since 2020.",
+      "text": "Entrectinib (Rozlytrek): a drug that blocks the NTRK signal. Approved for advanced lung cancer with an NTRK fusion. Authorised in Europe since 2020.",
       "sources": [
         {
           "id": "therapy:NTRK:Entrectinib",
-          "url": "https://www.fda.gov/drugs/science-and-research-drugs/table-pharmacogenomic-biomarkers-drug-labeling",
+          "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=c7c71b0c-2549-4495-86b6-c2807fa54908",
           "label": "FDA drug label / EMA record"
         }
       ]

@@ -1,7 +1,7 @@
 {
   "biomarker_id": "MSI-H-dMMR",
-  "generated_at": "2026-12-06T15:51:51+01:00",
-  "source_hash": "8b0ca1e8950386cedd15fff9d6617c5db0445fc97a146656461e6edb1d2a22cc",
+  "generated_at": "2026-12-13T21:35:45+01:00",
+  "source_hash": "b244a0b85dcf7b152734e8a4dcc681147e8a77e47b1e45905e086b860377a22f",
   "intro": {
     "what": [
       "MSI-H and dMMR are test findings about how a tumour repairs its DNA.",
@@ -225,6 +225,18 @@
       ]
     },
     {
+      "id": "trial:NCT03452774",
+      "category": "trials",
+      "text": "NCT03452774: SYNERGY-AI: Artificial Intelligence Based Precision Oncology Clinical Trial Matching and Registry. A recruiting study. Sites in 2 countries.",
+      "sources": [
+        {
+          "id": "trial:NCT03452774",
+          "url": "https://clinicaltrials.gov/study/NCT03452774",
+          "label": "ClinicalTrials.gov"
+        }
+      ]
+    },
+    {
       "id": "trial:NCT03736889",
       "category": "trials",
       "text": "NCT03736889: Tislelizumab (Anti-Programmed Cell Death Protein-1 (PD-1) Antibody) in MSI-H or dMMR Solid Tumors. A recruiting study (phase 2). Sites in 1 country.",
@@ -369,18 +381,6 @@
       ]
     },
     {
-      "id": "trial:NCT05845450",
-      "category": "trials",
-      "text": "NCT05845450: Pre-operative Targeted Treatments in Molecularly Selected Resectable Colorectal Cancer (UNICORN). A recruiting study (phase 2). Sites in 1 country.",
-      "sources": [
-        {
-          "id": "trial:NCT05845450",
-          "url": "https://clinicaltrials.gov/study/NCT05845450",
-          "label": "ClinicalTrials.gov"
-        }
-      ]
-    },
-    {
       "id": "trial:NCT05855200",
       "category": "trials",
       "text": "NCT05855200: Perioperative Dostarlimab in Participants With Untreated T4N0 or Stage III dMMR/MSI-H Resectable Colon Cancer. A recruiting study (phase 3). Sites in 28 countries.",
@@ -496,18 +496,6 @@
         {
           "id": "trial:NCT06529523",
           "url": "https://clinicaltrials.gov/study/NCT06529523",
-          "label": "ClinicalTrials.gov"
-        }
-      ]
-    },
-    {
-      "id": "trial:NCT06567782",
-      "category": "trials",
-      "text": "NCT06567782: Neoadjuvant Dostarlimab Plus Capecitabine Plus Oxaliplatin (CAPEOX) Vs CAPEOX With Previously Untreated T4N0 or…. A recruiting study (phase 2). Sites in 6 countries.",
-      "sources": [
-        {
-          "id": "trial:NCT06567782",
-          "url": "https://clinicaltrials.gov/study/NCT06567782",
           "label": "ClinicalTrials.gov"
         }
       ]
@@ -664,6 +652,18 @@
         {
           "id": "trial:NCT07562347",
           "url": "https://clinicaltrials.gov/study/NCT07562347",
+          "label": "ClinicalTrials.gov"
+        }
+      ]
+    },
+    {
+      "id": "trial:NCT07720258",
+      "category": "trials",
+      "text": "NCT07720258: Sacituzumab Tirumotecan (MK-2870) in Patients With Advanced Small Bowel Adenocarcinoma Refractory or Intolerant to…. A recruiting study (phase 2). Sites in 1 country.",
+      "sources": [
+        {
+          "id": "trial:NCT07720258",
+          "url": "https://clinicaltrials.gov/study/NCT07720258",
           "label": "ClinicalTrials.gov"
         }
       ]
