@@ -1,7 +1,7 @@
 {
   "biomarker_id": "MSI-H-dMMR",
-  "generated_at": "2026-12-06T15:51:51+01:00",
-  "source_hash": "8b0ca1e8950386cedd15fff9d6617c5db0445fc97a146656461e6edb1d2a22cc",
+  "generated_at": "2026-12-20T12:22:08+01:00",
+  "source_hash": "ba6d16f4dfb96883a745f283fc4038318f39431fef8504a22aa5d544ddcf5442",
   "intro": {
     "what": [
       "MSI-H and dMMR are test findings about how a tumour repairs its DNA.",
@@ -155,11 +155,11 @@
     {
       "id": "therapy:Durvalumab",
       "category": "mainstream",
-      "text": "Durvalumab (IMFINZI): a drug named on the FDA label in this snapshot. Approved for cancer of the womb with an MSI-H or dMMR finding.",
+      "text": "Durvalumab: a drug named on the FDA label in this snapshot. Approved for a use named on the FDA label. Authorised in Europe since 2018.",
       "sources": [
         {
           "id": "therapy:MSI-H-dMMR:Durvalumab",
-          "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=8baba4ea-2855-42fa-9bd9-5a7548d4cec3",
+          "url": "https://www.fda.gov/drugs/science-and-research-drugs/table-pharmacogenomic-biomarkers-drug-labeling",
           "label": "FDA drug label / EMA record"
         }
       ]
@@ -179,11 +179,11 @@
     {
       "id": "therapy:Lenvatinib",
       "category": "mainstream",
-      "text": "Lenvatinib (Lenvima): a drug that blocks a growth signal. Approved for thyroid cancer. Authorised in Europe since 2015.",
+      "text": "Lenvatinib: a drug named on the FDA label in this snapshot. Approved for a use named on the FDA label. Authorised in Europe since 2015.",
       "sources": [
         {
           "id": "therapy:MSI-H-dMMR:Lenvatinib",
-          "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=f4bedd21-efde-44c6-9d9c-b48b78d7ed1e",
+          "url": "https://www.fda.gov/drugs/science-and-research-drugs/table-pharmacogenomic-biomarkers-drug-labeling",
           "label": "FDA drug label / EMA record"
         }
       ]
@@ -220,6 +220,18 @@
         {
           "id": "trial:NCT03026140",
           "url": "https://clinicaltrials.gov/study/NCT03026140",
+          "label": "ClinicalTrials.gov"
+        }
+      ]
+    },
+    {
+      "id": "trial:NCT03452774",
+      "category": "trials",
+      "text": "NCT03452774: SYNERGY-AI: Artificial Intelligence Based Precision Oncology Clinical Trial Matching and Registry. A recruiting study. Sites in 2 countries.",
+      "sources": [
+        {
+          "id": "trial:NCT03452774",
+          "url": "https://clinicaltrials.gov/study/NCT03452774",
           "label": "ClinicalTrials.gov"
         }
       ]
@@ -369,18 +381,6 @@
       ]
     },
     {
-      "id": "trial:NCT05845450",
-      "category": "trials",
-      "text": "NCT05845450: Pre-operative Targeted Treatments in Molecularly Selected Resectable Colorectal Cancer (UNICORN). A recruiting study (phase 2). Sites in 1 country.",
-      "sources": [
-        {
-          "id": "trial:NCT05845450",
-          "url": "https://clinicaltrials.gov/study/NCT05845450",
-          "label": "ClinicalTrials.gov"
-        }
-      ]
-    },
-    {
       "id": "trial:NCT05855200",
       "category": "trials",
       "text": "NCT05855200: Perioperative Dostarlimab in Participants With Untreated T4N0 or Stage III dMMR/MSI-H Resectable Colon Cancer. A recruiting study (phase 3). Sites in 28 countries.",
@@ -453,18 +453,6 @@
       ]
     },
     {
-      "id": "trial:NCT06346197",
-      "category": "trials",
-      "text": "NCT06346197: Combination of Immune Checkpoint in Locally Advanced or Metastatic MSI/dMMR Esogastric Adenocarcinomas. A recruiting study (phase 3). Sites in 1 country.",
-      "sources": [
-        {
-          "id": "trial:NCT06346197",
-          "url": "https://clinicaltrials.gov/study/NCT06346197",
-          "label": "ClinicalTrials.gov"
-        }
-      ]
-    },
-    {
       "id": "trial:NCT06353854",
       "category": "trials",
       "text": "NCT06353854: Prospective National Cohort Evaluating Predictive Biomarkers of Resistance to Immunotherapy in Patients With MSI/dMMR…. A recruiting study. Sites in 1 country.",
@@ -496,18 +484,6 @@
         {
           "id": "trial:NCT06529523",
           "url": "https://clinicaltrials.gov/study/NCT06529523",
-          "label": "ClinicalTrials.gov"
-        }
-      ]
-    },
-    {
-      "id": "trial:NCT06567782",
-      "category": "trials",
-      "text": "NCT06567782: Neoadjuvant Dostarlimab Plus Capecitabine Plus Oxaliplatin (CAPEOX) Vs CAPEOX With Previously Untreated T4N0 or…. A recruiting study (phase 2). Sites in 6 countries.",
-      "sources": [
-        {
-          "id": "trial:NCT06567782",
-          "url": "https://clinicaltrials.gov/study/NCT06567782",
           "label": "ClinicalTrials.gov"
         }
       ]
@@ -609,18 +585,6 @@
       ]
     },
     {
-      "id": "trial:NCT07270666",
-      "category": "trials",
-      "text": "NCT07270666: ctDNA Testing to Inform Standard-of-Care Treatment Decisions in People With Endometrial Cancer. A recruiting study (NA). Sites in 1 country.",
-      "sources": [
-        {
-          "id": "trial:NCT07270666",
-          "url": "https://clinicaltrials.gov/study/NCT07270666",
-          "label": "ClinicalTrials.gov"
-        }
-      ]
-    },
-    {
       "id": "trial:NCT07274657",
       "category": "trials",
       "text": "NCT07274657: Superb Microvascular Imaging (SMI) and Two-Dimensional Endoscopic Ultrasound Guided Shear Wave Elastography (2D-SWE-EUS) in…. A recruiting study (NA). Sites in 1 country.",
@@ -628,6 +592,18 @@
         {
           "id": "trial:NCT07274657",
           "url": "https://clinicaltrials.gov/study/NCT07274657",
+          "label": "ClinicalTrials.gov"
+        }
+      ]
+    },
+    {
+      "id": "trial:NCT07328087",
+      "category": "trials",
+      "text": "NCT07328087: COLONYVAQ™, a Quantum-Classical Guided Personalized Neoantigen Vaccine for MSS Stage III Colorectal Cancer. A recruiting study (early phase 1). Sites in 1 country.",
+      "sources": [
+        {
+          "id": "trial:NCT07328087",
+          "url": "https://clinicaltrials.gov/study/NCT07328087",
           "label": "ClinicalTrials.gov"
         }
       ]
@@ -669,6 +645,18 @@
       ]
     },
     {
+      "id": "trial:NCT07720258",
+      "category": "trials",
+      "text": "NCT07720258: Sacituzumab Tirumotecan (MK-2870) in Patients With Advanced Small Bowel Adenocarcinoma Refractory or Intolerant to…. A recruiting study (phase 2). Sites in 1 country.",
+      "sources": [
+        {
+          "id": "trial:NCT07720258",
+          "url": "https://clinicaltrials.gov/study/NCT07720258",
+          "label": "ClinicalTrials.gov"
+        }
+      ]
+    },
+    {
       "id": "trial:NCT07780305",
       "category": "trials",
       "text": "NCT07780305: ABCSG R07 Rectal Cancer Registry. A recruiting study. Sites in 1 country.",
@@ -705,18 +693,6 @@
       ]
     },
     {
-      "id": "trial:NCT07841236",
-      "category": "trials",
-      "text": "NCT07841236: ctDNA-Guided Immunotherapy for dMMR/MSI-H Colon Cancer. A recruiting study (phase 2). Sites in 1 country.",
-      "sources": [
-        {
-          "id": "trial:NCT07841236",
-          "url": "https://clinicaltrials.gov/study/NCT07841236",
-          "label": "ClinicalTrials.gov"
-        }
-      ]
-    },
-    {
       "id": "trial:NCT07901582",
       "category": "trials",
       "text": "NCT07901582: Implementation of a Pain Management Plan in Major Open Abdominal Surgeries.. A recruiting study (NA). Sites in 1 country.",
@@ -724,6 +700,18 @@
         {
           "id": "trial:NCT07901582",
           "url": "https://clinicaltrials.gov/study/NCT07901582",
+          "label": "ClinicalTrials.gov"
+        }
+      ]
+    },
+    {
+      "id": "trial:NCT07991035",
+      "category": "trials",
+      "text": "NCT07991035: China Extension Cohort: Study of Perioperative Dostarlimab in Participants With Untreated T4N0 or Stage…. A recruiting study (phase 3). Sites in 1 country.",
+      "sources": [
+        {
+          "id": "trial:NCT07991035",
+          "url": "https://clinicaltrials.gov/study/NCT07991035",
           "label": "ClinicalTrials.gov"
         }
       ]

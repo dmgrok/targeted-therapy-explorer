@@ -1,7 +1,7 @@
 {
   "biomarker_id": "BRAF-V600E",
-  "generated_at": "2026-12-06T15:51:51+01:00",
-  "source_hash": "5b201aa2de97e1769f0e5391c12be4f83f6668efcdaee2daaf329b823e8f9a5e",
+  "generated_at": "2026-12-20T12:22:08+01:00",
+  "source_hash": "b33944d7e3a765b7d8eca77e788d882a6d1b921d75b411efb41e738d303fea0f",
   "intro": {
     "what": [
       "BRAF V600E is a change in the BRAF gene.",
@@ -393,6 +393,18 @@
       ]
     },
     {
+      "id": "trial:NCT05370807",
+      "category": "trials",
+      "text": "NCT05370807: A Clinical Trial of Regorafenib in Patients With Pretreated Advanced Melanoma: Definition of 1…. A recruiting study (phase 2). Sites in 1 country.",
+      "sources": [
+        {
+          "id": "trial:NCT05370807",
+          "url": "https://clinicaltrials.gov/study/NCT05370807",
+          "label": "ClinicalTrials.gov"
+        }
+      ]
+    },
+    {
       "id": "trial:NCT05503797",
       "category": "trials",
       "text": "NCT05503797: A Study to Assess the Efficacy and Safety of FORE8394 in Participants With Cancer…. A recruiting study (phase 2). Sites in 12 countries.",
@@ -424,18 +436,6 @@
         {
           "id": "trial:NCT05706779",
           "url": "https://clinicaltrials.gov/study/NCT05706779",
-          "label": "ClinicalTrials.gov"
-        }
-      ]
-    },
-    {
-      "id": "trial:NCT05768178",
-      "category": "trials",
-      "text": "NCT05768178: DETERMINE Trial Treatment Arm 05: Vemurafenib in Combination With Cobimetinib in Adult Patients With…. A recruiting study (phase 2 / phase 3). Sites in 1 country.",
-      "sources": [
-        {
-          "id": "trial:NCT05768178",
-          "url": "https://clinicaltrials.gov/study/NCT05768178",
           "label": "ClinicalTrials.gov"
         }
       ]
