@@ -1,7 +1,7 @@
 {
   "biomarker_id": "ALK",
-  "generated_at": "2026-12-06T15:51:51+01:00",
-  "source_hash": "c8caf8965311feac37672a349072bf898597c33eea23efd3af418c99d3f9545c",
+  "generated_at": "2026-12-20T12:22:08+01:00",
+  "source_hash": "ae2e7022c8f939cfb757054e795d3fbecd1e65e7b74c10979705872781356e1f",
   "intro": {
     "what": [
       "ALK is a gene.",
@@ -155,7 +155,7 @@
     {
       "id": "therapy:Ensartinib",
       "category": "mainstream",
-      "text": "Ensartinib (ENSACOVE): a drug that blocks the ALK signal. Approved for advanced lung cancer with an ALK change.",
+      "text": "Ensartinib (ENSACOVE): a drug that blocks the ALK signal. Approved for advanced lung cancer with an ALK change. Authorised in Europe since 2026.",
       "sources": [
         {
           "id": "therapy:ALK:Ensartinib",
@@ -743,11 +743,23 @@
     {
       "id": "trial:NCT07696832",
       "category": "trials",
-      "text": "NCT07696832: Efficacy and Safety of Ivonescimab Monotherapy as First-Line Treatment for PD-L1-Positive, Driver Gene-Negative, Locally…. A recruiting study. Sites in 1 country.",
+      "text": "NCT07696832: Real-World First-Line Ivonescimab in PD-L1-Positive Advanced NSCLC. A recruiting study. Sites in 1 country.",
       "sources": [
         {
           "id": "trial:NCT07696832",
           "url": "https://clinicaltrials.gov/study/NCT07696832",
+          "label": "ClinicalTrials.gov"
+        }
+      ]
+    },
+    {
+      "id": "trial:NCT07750704",
+      "category": "trials",
+      "text": "NCT07750704: Lorlatinib Plus Sacituzumab Tirumotecan With Peripheral ctDNA Guidance as First-Line Therapy for ALK Fusion-Positive NSCLC. A recruiting study (phase 2). Sites in 1 country.",
+      "sources": [
+        {
+          "id": "trial:NCT07750704",
+          "url": "https://clinicaltrials.gov/study/NCT07750704",
           "label": "ClinicalTrials.gov"
         }
       ]
