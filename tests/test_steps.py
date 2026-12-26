@@ -621,6 +621,19 @@ def test_practical_access() -> None:
         "P=0.002",
         "One setting",
         "Not an approval",
+        "Academic centres",
+        "examples, not a ranking",
+        "Memorial Sloan Kettering",
+        "MD Anderson",
+        "Dana-Farber",
+        "Gustave Roussy",
+        "Mainz",
+        "Tübingen",
+        "individueller Heilversuch",
+        "CeGaT",
+        "not a marketing authorisation",
+        "not a randomised clinical trial",
+        "paid for the treatment themselves",
     ):
         if phrase not in decoded and phrase not in vis:
             err(f"practical access missing {phrase!r}")
@@ -642,9 +655,27 @@ def test_practical_access() -> None:
         "https://clinicaltrials.gov/study/NCT05968326",
         "https://clinicaltrials.gov/study/NCT04486378",
         "https://www.biontech.com/int/en/home/mediaroom/news/statements/2026/08/BioNTech-Provides-Update-on-Phase-2-Clinical-Trial-of-Autogene-Cevumeran-in-Resected-Colorectal-Cancer.html",
+        "https://www.mskcc.org/",
+        "https://www.mdanderson.org/",
+        "https://www.dana-farber.org/",
+        "https://www.gustaveroussy.fr/",
+        "https://www.unimedizin-mainz.de/",
+        "https://www.medizin.uni-tuebingen.de/",
+        "https://www.gesetze-im-internet.de/amg_1976/__13.html",
+        "https://www.bundesaerztekammer.de/fileadmin/user_upload/BAEK/Aerztetag/130.DAET/2026-05-15_Beschlussprotokoll_neu_2.pdf",
+        "https://cegat.com/",
+        "https://cegat.com/diagnostics/tumor-diseases/cancerneo/",
+        "https://www.nature.com/articles/s41467-024-51315-8",
+        "https://academic.oup.com/neuro-oncology/article/27/1/302/7904860",
     ):
         if href not in html:
             err(f"practical access missing link {href}")
+    sections = re.findall(r'<section id="([^"]+)">', html)
+    if not any(
+        sections[i:i + 4] == ["cevumeran", "academic-centres", "heilversuch", "false-hope"]
+        for i in range(len(sections))
+    ):
+        err("practical access missing academic centres and Heilversuch sections in vaccine section")
     if "merck-and-moderna-will-present-results" not in html:
         err("practical access missing the Merck and Moderna release link")
     for bad in (
