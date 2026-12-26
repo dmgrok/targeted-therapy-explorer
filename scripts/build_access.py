@@ -53,7 +53,31 @@ URL = {
     "nct_interpath": "https://clinicaltrials.gov/study/NCT05933577",
     "nct_imcode": "https://clinicaltrials.gov/study/NCT05968326",
     "nct_bnt": "https://clinicaltrials.gov/study/NCT04486378",
+    "msk": "https://www.mskcc.org/",
+    "md_anderson": "https://www.mdanderson.org/",
+    "dana_farber": "https://www.dana-farber.org/",
+    "gustave_roussy": "https://www.gustaveroussy.fr/",
+    "mainz": "https://www.unimedizin-mainz.de/",
+    "tuebingen": "https://www.medizin.uni-tuebingen.de/",
+    "amg_13": "https://www.gesetze-im-internet.de/amg_1976/__13.html",
+    "medical_assembly": (
+        "https://www.bundesaerztekammer.de/fileadmin/user_upload/BAEK/Aerztetag/"
+        "130.DAET/2026-05-15_Beschlussprotokoll_neu_2.pdf"
+    ),
+    "cegat": "https://cegat.com/",
+    "cegat_cancerneo": "https://cegat.com/diagnostics/tumor-diseases/cancerneo/",
+    "latzer": "https://www.nature.com/articles/s41467-024-51315-8",
+    "peptide_editorial": "https://academic.oup.com/neuro-oncology/article/27/1/302/7904860",
 }
+
+ACADEMIC_CENTRES = (
+    ("msk", "Memorial Sloan Kettering Cancer Center (MSK)"),
+    ("md_anderson", "MD Anderson Cancer Center"),
+    ("dana_farber", "Dana-Farber Cancer Institute"),
+    ("gustave_roussy", "Gustave Roussy"),
+    ("mainz", "University Medical Center Mainz"),
+    ("tuebingen", "University Hospital Tübingen"),
+)
 
 # label, date or other source detail, note appended on the list only
 SOURCES = [
@@ -139,6 +163,13 @@ SOURCES = [
         "Registry page only",
         "No trial record is copied. A registry status may lag a sponsor statement.",
     ),
+    *((key, label, "Institution home page", "") for key, label in ACADEMIC_CENTRES),
+    ("amg_13", "German Medicines Act (AMG) §13", "See subsection 2b", "Manufacturing rules."),
+    ("medical_assembly", "German Medical Assembly", "May 2026, resolution Ic-13", ""),
+    ("cegat", "CeGaT", "Provider home page", ""),
+    ("cegat_cancerneo", "CeGaT CancerNeo", "Provider description", "Describes a test, not a vaccine."),
+    ("latzer", "Latzer et al., Nature Communications", "11 Aug 2024", "Observational report, not a trial."),
+    ("peptide_editorial", "Neuro-Oncology editorial", "19 Nov 2024", "Discusses self-payment and limits of the report."),
 ]
 
 
@@ -402,6 +433,46 @@ def page_body() -> str:
         + "<p>A registry status may lag a sponsor statement.</p>"
         + "</section>"
     )
+    academic_centres = (
+        '<section id="academic-centres">'
+        "<h3>Academic centres</h3>"
+        "<p>These centres are examples, not a ranking. Access to the investigational "
+        "mRNA vaccines above is through clinical trials. This step starts with the "
+        "treating team. These links do not show which trials are open at each centre.</p>"
+        "<ul>"
+        + "".join(f"<li>{link(key, label)}</li>" for key, label in ACADEMIC_CENTRES)
+        + "</ul>"
+        + care_line()
+        + "</section>"
+    )
+    heilversuch = (
+        '<section id="heilversuch">'
+        "<h3>Germany: individueller Heilversuch and bespoke N=1 pathways</h3>"
+        '<p>In Germany, a physician may consider an <em lang="de">individueller Heilversuch</em> '
+        "(individual healing attempt) outside a clinical trial when no effective standard "
+        "options remain. The decision is for one patient.</p>"
+        + cite("medical_assembly", "German Medical Assembly", "May 2026, resolution Ic-13")
+        + "<p>The German Medicines Act (AMG), §13(2b), provides a limited exemption "
+        "from the manufacturing licence requirement for certain medicines made under a "
+        "clinician’s direct responsibility for a named patient. It excludes advanced "
+        "therapy medicinal products. It is not a general permission to provide experimental treatments.</p>"
+        + cite("amg_13", "German Medicines Act (AMG) §13", "See subsection 2b")
+        + "<p>"
+        + link("cegat", "CeGaT")
+        + " in Tübingen offers tumour analysis for personalised vaccine design, "
+        "not the vaccine itself.</p>"
+        + cite("cegat_cancerneo", "CeGaT CancerNeo", "Provider description")
+        + "<p>CeGaT researchers co-authored a report on bespoke neoantigen peptide "
+        "vaccines given as individual healing attempts. These are peptide vaccines, "
+        "not mRNA vaccines. The patients in that report paid for the treatment themselves.</p>"
+        + cite("latzer", "Latzer et al., Nature Communications", "11 Aug 2024")
+        + cite("peptide_editorial", "Neuro-Oncology editorial", "19 Nov 2024")
+        + "<p>A single-patient (N=1) treatment attempt is not a marketing authorisation "
+        "and is not a randomised clinical trial. In contrast, structured mRNA vaccine trials "
+        "such as those for V940 and BNT122 follow a common study plan across participants.</p>"
+        + care_line()
+        + "</section>"
+    )
     return (
         "<h1>Practical access</h1>"
         '<p class="lede">One shared path. It is the same for everyone. '
@@ -425,6 +496,8 @@ def page_body() -> str:
         + caution
         + intismeran
         + cevumeran
+        + academic_centres
+        + heilversuch
         + '<section id="false-hope">'
         + "<h3>Read the figures with care</h3>"
         + "<p>One setting. One combination. Not an approval. "
