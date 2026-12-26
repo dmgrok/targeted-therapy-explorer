@@ -8,6 +8,7 @@ supplied for this page; nothing else is added.
 from __future__ import annotations
 
 import sys
+from functools import partial
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -17,6 +18,7 @@ from build_mockup import SITE, crumbs, esc, page_shell, write  # noqa: E402
 from build_site import DISCLAIMER_SHORT, fmt_date  # noqa: E402
 
 CHECKED = "Sources last checked 15 Nov 2026"
+EVIDENCE_CHECKED = "Sources last checked 26 Dec 2026"
 
 URL = {
     "nci_centers": "https://www.cancer.gov/research/infrastructure/cancer-centers/find",
@@ -68,6 +70,30 @@ URL = {
     "cegat_cancerneo": "https://cegat.com/diagnostics/tumor-diseases/cancerneo/",
     "latzer": "https://www.nature.com/articles/s41467-024-51315-8",
     "peptide_editorial": "https://academic.oup.com/neuro-oncology/article/27/1/302/7904860",
+    "ctg_platform_search": "https://clinicaltrials.gov/search?term=personalized%20neoantigen%20peptide%20mRNA",
+    "platform_review": "https://www.nature.com/articles/s41587-026-03018-2",
+    "weber": "https://pubmed.ncbi.nlm.nih.gov/38246194/",
+    "keynote_followup": "https://doi.org/10.1200/JCO-26-00835",
+    "rojas_followup": "https://www.nature.com/articles/s41586-024-08508-4",
+    "ott": "https://www.nature.com/articles/nature22991",
+    "hu": "https://www.nature.com/articles/s41591-020-01206-4",
+    "hilf": "https://www.nature.com/articles/s41586-018-0810-y",
+    "evx": "https://clinicaltrials.gov/study/NCT05309421",
+    "inature": "https://doi.org/10.1016/j.annonc.2026.10.045",
+    "priority_review": (
+        "https://www.merck.com/news/merck-and-moderna-receive-u-s-fda-priority-review-for-"
+        "intismeran-autogene-plus-keytruda-pembrolizumab-as-adjuvant-therapy-for-completely-"
+        "resected-stage-iib-iv-melanoma/"
+    ),
+    "fda_purple_book": "https://purplebooksearch.fda.gov/",
+    "ema_medicines": "https://www.ema.europa.eu/en/medicines",
+    "medicare_model": "https://doi.org/10.18553/jmcp.2026.32.12.1474",
+    "nci_trial_costs": "https://www.cancer.gov/research/participate/clinical-trials/paying",
+    "biskup_webinar": (
+        "https://community.cancerpatientlab.org/c/learning-sessions/"
+        "the-potential-of-personalized-cancer-vaccines-starting-with-brain-cancer-saskia-biskup-md-phd-141"
+    ),
+    "family_costs": "https://insidestuartshead.co.uk/cegat",
 }
 
 ACADEMIC_CENTRES = (
@@ -78,6 +104,27 @@ ACADEMIC_CENTRES = (
     ("mainz", "University Medical Center Mainz"),
     ("tuebingen", "University Hospital Tübingen"),
 )
+
+EVIDENCE_SOURCES = (
+    ("ctg_platform_search", "ClinicalTrials.gov platform search", "Registry search", ""),
+    ("platform_review", "Nature Biotechnology review", "2026", "Discusses the lack of head-to-head trials."),
+    ("weber", "Weber et al., Lancet", "2024", "KEYNOTE-942 primary report."),
+    ("keynote_followup", "KEYNOTE-942 five-year report, Journal of Clinical Oncology", "2026", ""),
+    ("rojas_followup", "Rojas et al., Nature", "2025", "Follow-up of the same Phase 1 trial."),
+    ("ott", "Ott et al., Nature", "2017", "NeoVax."),
+    ("hu", "Hu et al., Nature Medicine", "2021", "NeoVax follow-up."),
+    ("hilf", "Hilf et al., Nature", "2019", "GAPVAC."),
+    ("evx", "EVX-01 Phase 2 study description", "ClinicalTrials.gov", ""),
+    ("inature", "iNATURE investigators, Annals of Oncology", "2026 conference abstract", ""),
+    ("priority_review", "Merck and Moderna priority review announcement", "22 Dec 2026", ""),
+    ("fda_purple_book", "FDA Purple Book", "US database of licensed biologics", ""),
+    ("ema_medicines", "EMA medicines database", "EU regulatory information", ""),
+    ("medicare_model", "Journal of Managed Care & Specialty Pharmacy", "Dec 2026", "Economic model, not a price."),
+    ("nci_trial_costs", "NCI: Who pays for clinical trials?", "US research and routine-care costs", ""),
+    ("biskup_webinar", "Cancer Patient Lab webinar summary", "2025", "Reported costs, not a tariff."),
+    ("family_costs", "Inside Stuart’s Head: family account", "Costs paid in 2021", "Not a current quote."),
+)
+EVIDENCE_KEYS = {key for key, *_ in EVIDENCE_SOURCES}
 
 # label, date or other source detail, note appended on the list only
 SOURCES = [
@@ -169,7 +216,8 @@ SOURCES = [
     ("cegat", "CeGaT", "Provider home page", ""),
     ("cegat_cancerneo", "CeGaT CancerNeo", "Provider description", "Describes a test, not a vaccine."),
     ("latzer", "Latzer et al., Nature Communications", "11 Aug 2024", "Observational report, not a trial."),
-    ("peptide_editorial", "Neuro-Oncology editorial", "19 Nov 2024", "Discusses self-payment and limits of the report."),
+    ("peptide_editorial", "Neuro-Oncology editorial", "Jan 2025 issue; online 19 Nov 2024", "Discusses self-payment and limits of the report."),
+    *EVIDENCE_SOURCES,
 ]
 
 
@@ -177,10 +225,10 @@ def link(key: str, label: str) -> str:
     return f'<a href="{esc(URL[key])}">{esc(label)}</a>'
 
 
-def cite(key: str, label: str, detail: str) -> str:
+def cite(key: str, label: str, detail: str, *, checked: str = CHECKED) -> str:
     extra = f" {esc(detail)}." if detail else ""
     return (
-        f'<p class="fine">Source: {link(key, label)}.{extra} {esc(CHECKED)}.</p>'
+        f'<p class="fine">Source: {link(key, label)}.{extra} {esc(checked)}.</p>'
     )
 
 
@@ -217,13 +265,15 @@ def source_list() -> str:
         terms = ""
         if key in ("who_search", "who_tool"):
             terms = " " + link("who_terms", "ICTRP terms on downloading records") + "."
+        checked = EVIDENCE_CHECKED if key in EVIDENCE_KEYS else CHECKED
         items.append(
-            f"<li>{link(key, label)}.{detail_h}{note_h}{terms} {esc(CHECKED)}.</li>"
+            f"<li>{link(key, label)}.{detail_h}{note_h}{terms} {esc(checked)}.</li>"
         )
     return '<ul class="source-dates">' + "".join(items) + "</ul>"
 
 
 def page_body() -> str:
+    evidence_cite = partial(cite, checked=EVIDENCE_CHECKED)
     find = (
         '<section id="find-a-centre">'
         "<h3>Find a specialist or a centre</h3>"
@@ -340,13 +390,35 @@ def page_body() -> str:
         "<p>This step starts with the treating team.</p>"
         "<p>Trial slots, geography and made-to-order manufacturing: "
         "General explanation, check with the care team.</p>"
-        "<p>No personalised mRNA cancer vaccine marketing authorisation was found "
-        "in the sources linked on this page. There is no reimbursement table.</p>"
-        + cite_set()
-        + "<p>One Phase 1 figure is a trial benchmark. It is not a country average. "
+        "<p>There is no reimbursement table.</p>"
+        "<p>One Phase 1 figure is a trial benchmark. It is not a country average. "
         "Rojas et al., Nature, 10 May 2023, report a vaccine produced in ≤6 weeks. "
         "The first dose was ≤9 weeks after surgery.</p>"
         + cite("rojas", "Rojas et al., Nature", "10 May 2023")
+        + "<h4>Pricing</h4>"
+        "<p><strong>Personalized mRNA (V940 and BNT122): no verified commercial list price.</strong> "
+        "No US or EU marketing authorization was found as of December 2026. "
+        "Merck and Moderna announced FDA priority review for V940 on 22 December 2026, with a target "
+        "decision date of 28 June 2027. Priority review is not approval.</p>"
+        + evidence_cite("priority_review", "Merck and Moderna priority review announcement", "22 Dec 2026")
+        + evidence_cite("fda_purple_book", "FDA Purple Book", "US database of licensed biologics")
+        + evidence_cite("ema_medicines", "EMA medicines database", "EU regulatory information")
+        + "<p>A December 2026 US Medicare model estimated a threshold of about US$38,000 per treated "
+        "patient at US$150,000 per quality-adjusted life year (QALY). This is a model output, "
+        "not a manufacturer price.</p>"
+        + evidence_cite("medicare_model", "Journal of Managed Care & Specialty Pharmacy", "Dec 2026")
+        + "<p>In clinical trials, sponsors may cover research costs such as the study drug. "
+        "Routine care and travel may still cost the participant.</p>"
+        + evidence_cite("nci_trial_costs", "NCI: Who pays for clinical trials?", "US guidance")
+        + "<p><strong>Private German peptide vaccines: no verified current public tariff.</strong> "
+        "The CeGaT CancerNeo page describes diagnostics, not a vaccine price. A 2025 Cancer Patient Lab "
+        "webinar summary reported US$10,000–20,000 for diagnostics and up to US$60,000 for manufacturing, "
+        "treatment and monitoring. A family reported paying about €10,000 for diagnostics, "
+        "€39,000 for the vaccine treatment and €3,000 for monitoring in 2021. "
+        "These are reported historical examples, not current quotes.</p>"
+        + evidence_cite("cegat_cancerneo", "CeGaT CancerNeo", "Provider description")
+        + evidence_cite("biskup_webinar", "Cancer Patient Lab webinar summary", "2025")
+        + evidence_cite("family_costs", "Inside Stuart’s Head: family account", "Costs paid in 2021")
         + care_line()
         + "</section>"
     )
@@ -473,6 +545,60 @@ def page_body() -> str:
         + care_line()
         + "</section>"
     )
+    vaccine_evidence = (
+        '<section id="vaccine-evidence">'
+        "<h3>Peptide vs mRNA personalized cancer vaccines: clinical evidence</h3>"
+        "<p><strong>Better studied, not proven more effective.</strong> No randomized head-to-head "
+        "human trial was found comparing personalized neoantigen peptide and mRNA cancer vaccines. "
+        "The strongest mRNA data below apply to one product, in combination with another treatment, "
+        "in one type of cancer. They do not show that the mRNA platform is superior.</p>"
+        + evidence_cite("ctg_platform_search", "ClinicalTrials.gov platform search", "Registry search")
+        + evidence_cite("platform_review", "Nature Biotechnology review", "2026")
+        + "<h4>V940 (intismeran autogene, mRNA)</h4>"
+        "<p>Phase 3 INTerpath-001 randomized 1,137 people after melanoma surgery. At 24 months, "
+        "recurrence-free survival (RFS) was 82.2% with V940 plus pembrolizumab vs 70.0% with "
+        "pembrolizumab plus placebo (P&lt;0.001). Distant-metastasis-free survival (DMFS) was 88.5% vs "
+        "80.2% (P=0.002). The RFS hazard ratio (HR) was 0.99 before six months and 0.42 after "
+        "six months. An overall survival benefit has not been established.</p>"
+        + evidence_cite("long", "Long et al., NEJM", "Nov 2026")
+        + evidence_cite("merck", "Merck and Moderna release", "22 Oct 2026")
+        + "<p>Phase 2b KEYNOTE-942 randomized 157 people with resected melanoma to V940 plus "
+        "pembrolizumab or pembrolizumab alone. The initial RFS HR was 0.561 (95% CI 0.309–1.017). "
+        "At the descriptive five-year follow-up, the RFS HR was 0.510 and the DMFS HR was 0.411.</p>"
+        + evidence_cite("weber", "Weber et al., Lancet", "2024")
+        + evidence_cite("keynote_followup", "KEYNOTE-942 five-year report, Journal of Clinical Oncology", "2026")
+        + "<h4>BNT122 (autogene cevumeran, mRNA)</h4>"
+        "<p>In a Phase 1 study after pancreatic cancer surgery, 8 of 16 vaccinated patients had a "
+        "measured T-cell response. At a median 3.2 years of follow-up, median RFS was not reached "
+        "in immune responders and was 13.4 months in nonresponders. This was not a randomized "
+        "comparison, and patients received other treatments too. Randomized Phase 2 IMCODE003 "
+        "is ongoing.</p>"
+        + evidence_cite("rojas", "Rojas et al., Nature", "2023")
+        + evidence_cite("rojas_followup", "Rojas et al., Nature", "2025")
+        + evidence_cite("nct_imcode", "IMCODE003 (NCT05968326)", "Registry study description")
+        + "<h4>Private German neoantigen peptide treatment</h4>"
+        "<p>Latzer et al. retrospectively reviewed 173 self-paying glioblastoma patients who received CeGaT-associated "
+        "peptide vaccines outside a trial. The median time from diagnosis to first vaccination was "
+        "10.3 months. Matching to historical controls cannot rule out selection bias, including "
+        "that patients had to live long enough to start vaccination.</p>"
+        + evidence_cite("latzer", "Latzer et al., Nature Communications", "2024")
+        + evidence_cite("peptide_editorial", "Neuro-Oncology editorial", "2025 issue")
+        + "<h4>Other personalized peptide trials</h4>"
+        "<p>Early studies of NeoVax in melanoma and GAPVAC in glioblastoma documented immune "
+        "responses. The Phase 2 EVX-01 melanoma trial used one treatment group, with no randomized "
+        "control group.</p>"
+        + evidence_cite("ott", "Ott et al., Nature", "2017")
+        + evidence_cite("hu", "Hu et al., Nature Medicine", "2021")
+        + evidence_cite("hilf", "Hilf et al., Nature", "2019")
+        + evidence_cite("evx", "EVX-01 Phase 2 study description", "ClinicalTrials.gov")
+        + "<p>The iNATURE Phase 2 conference abstract is a counterexample: it reports 35 people "
+        "randomized to a personalized peptide vaccine or placebo, both with radiotherapy. Median "
+        "progression-free survival was 10.3 vs 3.1 months (HR 0.29). This is evidence for a "
+        "different treatment in a different setting. The gap is in the design and maturity of "
+        "the evidence, not proof that either platform works better.</p>"
+        + evidence_cite("inature", "iNATURE investigators, Annals of Oncology", "2026 conference abstract")
+        + "</section>"
+    )
     return (
         "<h1>Practical access</h1>"
         '<p class="lede">One shared path. It is the same for everyone. '
@@ -480,7 +606,8 @@ def page_body() -> str:
         "Country names are examples. This page is not a ranking of treatments, "
         "countries or centres.</p>"
         '<p class="confidence-line">Not medical advice. Talk to your oncologist. '
-        f"{esc(CHECKED)}.</p>"
+        f"{esc(CHECKED)} for the original access guidance. "
+        f"{esc(EVIDENCE_CHECKED)} for the evidence and pricing update.</p>"
         "<p>The 12 November 2026 snapshot date on this page is the site-wide date "
         "for the data tables. "
         f"{esc(CHECKED)}.</p>"
@@ -506,9 +633,10 @@ def page_body() -> str:
         + cite("merck", "Merck and Moderna release", "22 Oct 2026")
         + cite("biontech", "BioNTech statement", "28 Aug 2026")
         + "</section>"
+        + vaccine_evidence
         + '<section id="source-list">'
         + "<h2>Sources</h2>"
-        + f"<p><strong>{esc(CHECKED)}.</strong></p>"
+        + f"<p><strong>{esc(EVIDENCE_CHECKED)} for the new evidence and pricing sources.</strong></p>"
         + source_list()
         + "</section>"
         + "</article>"
@@ -526,7 +654,7 @@ def merged_notice(snap: dict) -> str:
         "The "
         f'<time datetime="{esc(snap["snapshotDate"])}">{esc(fmt_date(snap["snapshotDate"]))}</time> '
         "snapshot is the site-wide date for the data tables. "
-        f"{esc(CHECKED)}. "
+        f"{esc(EVIDENCE_CHECKED)} for the evidence and pricing update. "
         '<a href="notice.html">Full notice</a>.'
         "</div>"
     )

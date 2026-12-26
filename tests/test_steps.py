@@ -676,6 +676,80 @@ def test_practical_access() -> None:
         for i in range(len(sections))
     ):
         err("practical access missing academic centres and Heilversuch sections in vaccine section")
+    if not any(
+        sections[i:i + 2] == ["false-hope", "vaccine-evidence"]
+        for i in range(len(sections))
+    ):
+        err("vaccine evidence must immediately follow false-hope")
+    vaccine_evidence = section(decoded, "vaccine-evidence")
+    pricing = section(decoded, "reach").partition("<h4>Pricing</h4>")[2]
+    for content, phrases, sources in (
+        (
+            vaccine_evidence,
+            (
+                "Peptide vs mRNA personalized cancer vaccines: clinical evidence",
+                "Better studied, not proven more effective",
+                "No randomized head-to-head human trial was found",
+                "1,137", "82.2%", "70.0%", "P<0.001", "88.5%", "80.2%", "P=0.002",
+                "0.99 before six months and 0.42 after six months",
+                "overall survival benefit has not been established",
+                "KEYNOTE-942 randomized 157", "five-year follow-up",
+                "8 of 16", "13.4 months in nonresponders", "not a randomized comparison",
+                "Randomized Phase 2 IMCODE003", "173 self-paying glioblastoma patients",
+                "outside a trial", "10.3 months", "historical controls", "selection bias",
+                "NeoVax", "GAPVAC", "Phase 2 EVX-01", "one treatment group",
+                "iNATURE Phase 2 conference abstract", "35 people randomized",
+                "10.3 vs 3.1 months (HR 0.29)",
+            ),
+            (
+                "https://clinicaltrials.gov/search?term=personalized%20neoantigen%20peptide%20mRNA",
+                "https://www.nature.com/articles/s41587-026-03018-2",
+                "https://www.nejm.org/doi/full/10.1056/NEJMoa2609762",
+                "https://pubmed.ncbi.nlm.nih.gov/38246194/",
+                "https://doi.org/10.1200/JCO-26-00835",
+                "https://www.nature.com/articles/s41586-023-06063-y",
+                "https://www.nature.com/articles/s41586-024-08508-4",
+                "https://clinicaltrials.gov/study/NCT05968326",
+                "https://www.nature.com/articles/s41467-024-51315-8",
+                "https://academic.oup.com/neuro-oncology/article/27/1/302/7904860",
+                "https://www.nature.com/articles/nature22991",
+                "https://www.nature.com/articles/s41591-020-01206-4",
+                "https://www.nature.com/articles/s41586-018-0810-y",
+                "https://clinicaltrials.gov/study/NCT05309421",
+                "https://doi.org/10.1016/j.annonc.2026.10.045",
+            ),
+        ),
+        (
+            pricing,
+            (
+                "no verified commercial list price", "No US or EU marketing authorization",
+                "22 December 2026", "28 June 2027", "Priority review is not approval",
+                "US$38,000 per treated patient", "US$150,000 per quality-adjusted life year",
+                "model output, not a manufacturer price", "study drug", "Routine care and travel",
+                "no verified current public tariff", "US$10,000–20,000", "US$60,000",
+                "€10,000", "€39,000", "€3,000", "2021", "not current quotes",
+            ),
+            (
+                "https://www.merck.com/news/merck-and-moderna-receive-u-s-fda-priority-review-for-"
+                "intismeran-autogene-plus-keytruda-pembrolizumab-as-adjuvant-therapy-for-completely-"
+                "resected-stage-iib-iv-melanoma/",
+                "https://purplebooksearch.fda.gov/",
+                "https://www.ema.europa.eu/en/medicines",
+                "https://doi.org/10.18553/jmcp.2026.32.12.1474",
+                "https://www.cancer.gov/research/participate/clinical-trials/paying",
+                "https://cegat.com/diagnostics/tumor-diseases/cancerneo/",
+                "https://community.cancerpatientlab.org/c/learning-sessions/"
+                "the-potential-of-personalized-cancer-vaccines-starting-with-brain-cancer-saskia-biskup-md-phd-141",
+                "https://insidestuartshead.co.uk/cegat",
+            ),
+        ),
+    ):
+        for phrase in phrases:
+            if phrase not in content:
+                err(f"practical access evidence or pricing missing {phrase!r}")
+        for href in sources:
+            if f'href="{href}"' not in content or f'href="{href}"' not in section(decoded, "source-list"):
+                err(f"practical access evidence or pricing missing citation {href}")
     if "merck-and-moderna-will-present-results" not in html:
         err("practical access missing the Merck and Moderna release link")
     for bad in (
