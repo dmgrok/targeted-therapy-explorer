@@ -1,7 +1,7 @@
 {
   "biomarker_id": "HER2",
-  "generated_at": "2026-12-20T12:22:08+01:00",
-  "source_hash": "f37b4ff0e0091d5dad88b928c868f650d46d2e52d1fa54e07a9a96765edb1d74",
+  "generated_at": "2026-12-27T13:19:41+01:00",
+  "source_hash": "a956148143b18b1fcdb0a4ba1b5cd6d4371c988d219b7b90c88e64aa2deaa1ae",
   "intro": {
     "what": [
       "HER2, also called ERBB2, is a gene.",
@@ -477,18 +477,6 @@
       ]
     },
     {
-      "id": "trial:NCT04585958",
-      "category": "trials",
-      "text": "NCT04585958: Testing the Combination of DS-8201a and Olaparib in HER2-Expressing Cancers With Expansion in Patients…. A recruiting study (phase 1). Sites in 1 country.",
-      "sources": [
-        {
-          "id": "trial:NCT04585958",
-          "url": "https://clinicaltrials.gov/study/NCT04585958",
-          "label": "ClinicalTrials.gov"
-        }
-      ]
-    },
-    {
       "id": "trial:NCT04886804",
       "category": "trials",
       "text": "NCT04886804: Beamion LUNG-1: A Study to Test Different Doses of Zongertinib in People With Different…. A recruiting study (phase 1). Sites in 18 countries.",
@@ -520,6 +508,18 @@
         {
           "id": "trial:NCT05417594",
           "url": "https://clinicaltrials.gov/study/NCT05417594",
+          "label": "ClinicalTrials.gov"
+        }
+      ]
+    },
+    {
+      "id": "trial:NCT05704829",
+      "category": "trials",
+      "text": "NCT05704829: NeoAdjuvant Therapy With Trastuzumab-deruxtecan Versus Chemotherapy+Trastuzumab+Pertuzumab in HER2+ Early Breast Cancer. A recruiting study (phase 2). Sites in 1 country.",
+      "sources": [
+        {
+          "id": "trial:NCT05704829",
+          "url": "https://clinicaltrials.gov/study/NCT05704829",
           "label": "ClinicalTrials.gov"
         }
       ]
@@ -609,6 +609,18 @@
       ]
     },
     {
+      "id": "trial:NCT06439771",
+      "category": "trials",
+      "text": "NCT06439771: A Phase 2 Study to Evaluate the Efficacy, Safety and Pharmacokinetics of YL202 in…. A recruiting study (phase 2). Sites in 1 country.",
+      "sources": [
+        {
+          "id": "trial:NCT06439771",
+          "url": "https://clinicaltrials.gov/study/NCT06439771",
+          "label": "ClinicalTrials.gov"
+        }
+      ]
+    },
+    {
       "id": "trial:NCT06452277",
       "category": "trials",
       "text": "NCT06452277: A Study to Learn More About How Well Sevabertinib Works and How Safe it…. A recruiting study (phase 3). Sites in 36 countries.",
@@ -669,13 +681,13 @@
       ]
     },
     {
-      "id": "trial:NCT07095023",
+      "id": "trial:NCT07007559",
       "category": "trials",
-      "text": "NCT07095023: Neoadjuvant Oral Paclitaxel Plus Subcutaneous Pertuzumab/Trastuzumab in Patients With HER2-positive Breast Cancer. A recruiting study (NA). Sites in 1 country.",
+      "text": "NCT07007559: ASPEN-09-03: A Study of Evorpacept in Combination With Trastuzumab and Chemotherapy in Metastatic HER2-Positive Breast Cancer. A recruiting study (phase 2). Sites in 8 countries.",
       "sources": [
         {
-          "id": "trial:NCT07095023",
-          "url": "https://clinicaltrials.gov/study/NCT07095023",
+          "id": "trial:NCT07007559",
+          "url": "https://clinicaltrials.gov/study/NCT07007559",
           "label": "ClinicalTrials.gov"
         }
       ]
@@ -705,30 +717,6 @@
       ]
     },
     {
-      "id": "trial:NCT07217990",
-      "category": "trials",
-      "text": "NCT07217990: Neoadjuvant Complete Response Customized Treatment Approach for Definitive Management of Breast Cancer. A recruiting study (phase 1 / phase 2). Sites in 1 country.",
-      "sources": [
-        {
-          "id": "trial:NCT07217990",
-          "url": "https://clinicaltrials.gov/study/NCT07217990",
-          "label": "ClinicalTrials.gov"
-        }
-      ]
-    },
-    {
-      "id": "trial:NCT07413939",
-      "category": "trials",
-      "text": "NCT07413939: RO7771950 Versus Tucatinib in Combination With Trastuzumab and Capecitabine in People With Locally Advanced…. A recruiting study (phase 2 / phase 3). Sites in 26 countries.",
-      "sources": [
-        {
-          "id": "trial:NCT07413939",
-          "url": "https://clinicaltrials.gov/study/NCT07413939",
-          "label": "ClinicalTrials.gov"
-        }
-      ]
-    },
-    {
       "id": "trial:NCT07483684",
       "category": "trials",
       "text": "NCT07483684: A Clinical Study to Evaluate Injection TQB2102 for the Treatment of Patients With HER2…. A recruiting study (phase 3). Sites in 1 country.",
@@ -736,6 +724,18 @@
         {
           "id": "trial:NCT07483684",
           "url": "https://clinicaltrials.gov/study/NCT07483684",
+          "label": "ClinicalTrials.gov"
+        }
+      ]
+    },
+    {
+      "id": "trial:NCT07528898",
+      "category": "trials",
+      "text": "NCT07528898: Trastuzumab Rezetecan for Injection (Aivuda) Plus Pertuzumab in HER2-Positive Breast Cancer: An Exploratory Clinical Study.. A recruiting study (phase 2). Sites in 1 country.",
+      "sources": [
+        {
+          "id": "trial:NCT07528898",
+          "url": "https://clinicaltrials.gov/study/NCT07528898",
           "label": "ClinicalTrials.gov"
         }
       ]
@@ -784,6 +784,18 @@
         {
           "id": "trial:NCT07619534",
           "url": "https://clinicaltrials.gov/study/NCT07619534",
+          "label": "ClinicalTrials.gov"
+        }
+      ]
+    },
+    {
+      "id": "trial:NCT07660055",
+      "category": "trials",
+      "text": "NCT07660055: [177Lu]Lu-DWJ155 and [68Ga]Ga-DWJ155 in Patients With Solid Tumors. A recruiting study (phase 1). Sites in 5 countries.",
+      "sources": [
+        {
+          "id": "trial:NCT07660055",
+          "url": "https://clinicaltrials.gov/study/NCT07660055",
           "label": "ClinicalTrials.gov"
         }
       ]

@@ -1,7 +1,7 @@
 {
   "biomarker_id": "EGFR",
-  "generated_at": "2026-12-20T12:22:08+01:00",
-  "source_hash": "f2c32107d9af28910bb15ff73c6505c949c026ee2781abe4c3d99f28f1ec1365",
+  "generated_at": "2026-12-27T13:19:41+01:00",
+  "source_hash": "ec7576f70cc35525db83c9646006424da9642633e23a2a49b9c35984708623c5",
   "intro": {
     "what": [
       "EGFR is a gene.",
@@ -489,18 +489,6 @@
       ]
     },
     {
-      "id": "trial:NCT07005102",
-      "category": "trials",
-      "text": "NCT07005102: A Study to Assess Adverse Events, Change in Disease Activity of Intravenous Telisotuzumab Adizutecan…. A recruiting study (phase 2 / phase 3). Sites in 13 countries.",
-      "sources": [
-        {
-          "id": "trial:NCT07005102",
-          "url": "https://clinicaltrials.gov/study/NCT07005102",
-          "label": "ClinicalTrials.gov"
-        }
-      ]
-    },
-    {
       "id": "trial:NCT07100080",
       "category": "trials",
       "text": "NCT07100080: Izalontamab Brengitecan (BMS-986507) Versus Platinum-based Chemotherapy With or Without Amivantamab for EGFR-mutated Non-small Cell…. A recruiting study (phase 2 / phase 3). Sites in 25 countries.",
@@ -585,6 +573,18 @@
       ]
     },
     {
+      "id": "trial:NCT07405190",
+      "category": "trials",
+      "text": "NCT07405190: Ivonescimab Alone And With Carboplatin/Pemetrexed For NSCLC. A recruiting study (phase 2). Sites in 1 country.",
+      "sources": [
+        {
+          "id": "trial:NCT07405190",
+          "url": "https://clinicaltrials.gov/study/NCT07405190",
+          "label": "ClinicalTrials.gov"
+        }
+      ]
+    },
+    {
       "id": "trial:NCT07476287",
       "category": "trials",
       "text": "NCT07476287: Symbiotic-Lung-14: A Study to Learn About the Study Medicine Called PF08634404 in Combination With…. A recruiting study (phase 2). Sites in 13 countries.",
@@ -592,6 +592,18 @@
         {
           "id": "trial:NCT07476287",
           "url": "https://clinicaltrials.gov/study/NCT07476287",
+          "label": "ClinicalTrials.gov"
+        }
+      ]
+    },
+    {
+      "id": "trial:NCT07586202",
+      "category": "trials",
+      "text": "NCT07586202: Neoadjuvant Amivantamab With Either Lazertinib or Chemotherapy in Participants With Resectable EGFR-Mutated NSCLC. A recruiting study (phase 2). Sites in 6 countries.",
+      "sources": [
+        {
+          "id": "trial:NCT07586202",
+          "url": "https://clinicaltrials.gov/study/NCT07586202",
           "label": "ClinicalTrials.gov"
         }
       ]
@@ -633,13 +645,13 @@
       ]
     },
     {
-      "id": "trial:NCT07948408",
+      "id": "trial:NCT08003970",
       "category": "trials",
-      "text": "NCT07948408: WSD0922-FU Versus Chemotherapy In Patients With C797S+ Advanced Non-small Cell Lung Cancer. A recruiting study (phase 3). Sites in 1 country.",
+      "text": "NCT08003970: Efficacy and Safety of LK101 Injection in Advanced Solid Tumors. A recruiting study (phase 2). Sites in 1 country.",
       "sources": [
         {
-          "id": "trial:NCT07948408",
-          "url": "https://clinicaltrials.gov/study/NCT07948408",
+          "id": "trial:NCT08003970",
+          "url": "https://clinicaltrials.gov/study/NCT08003970",
           "label": "ClinicalTrials.gov"
         }
       ]
