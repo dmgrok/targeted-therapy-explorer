@@ -1,7 +1,7 @@
 {
   "biomarker_id": "ALK",
-  "generated_at": "2026-12-20T12:22:08+01:00",
-  "source_hash": "ae2e7022c8f939cfb757054e795d3fbecd1e65e7b74c10979705872781356e1f",
+  "generated_at": "2026-12-27T13:19:41+01:00",
+  "source_hash": "96f492840804edf0d2c87c9232790db1dc1913dff8badb298ac94dbd3513fd98",
   "intro": {
     "what": [
       "ALK is a gene.",
@@ -784,6 +784,18 @@
         {
           "id": "trial:NCT07810933",
           "url": "https://clinicaltrials.gov/study/NCT07810933",
+          "label": "ClinicalTrials.gov"
+        }
+      ]
+    },
+    {
+      "id": "trial:NCT08003970",
+      "category": "trials",
+      "text": "NCT08003970: Efficacy and Safety of LK101 Injection in Advanced Solid Tumors. A recruiting study (phase 2). Sites in 1 country.",
+      "sources": [
+        {
+          "id": "trial:NCT08003970",
+          "url": "https://clinicaltrials.gov/study/NCT08003970",
           "label": "ClinicalTrials.gov"
         }
       ]

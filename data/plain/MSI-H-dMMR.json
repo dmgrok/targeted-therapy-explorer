@@ -1,7 +1,7 @@
 {
   "biomarker_id": "MSI-H-dMMR",
-  "generated_at": "2026-12-20T12:22:08+01:00",
-  "source_hash": "ba6d16f4dfb96883a745f283fc4038318f39431fef8504a22aa5d544ddcf5442",
+  "generated_at": "2026-12-27T13:19:41+01:00",
+  "source_hash": "bd04f453a66b049c89b34d34b0e0441f55be0b6af451deb4fad28a5d1fda7e1d",
   "intro": {
     "what": [
       "MSI-H and dMMR are test findings about how a tumour repairs its DNA.",
@@ -155,11 +155,11 @@
     {
       "id": "therapy:Durvalumab",
       "category": "mainstream",
-      "text": "Durvalumab: a drug named on the FDA label in this snapshot. Approved for a use named on the FDA label. Authorised in Europe since 2018.",
+      "text": "Durvalumab (IMFINZI): a drug named on the FDA label in this snapshot. Approved for cancer of the womb with an MSI-H or dMMR finding.",
       "sources": [
         {
           "id": "therapy:MSI-H-dMMR:Durvalumab",
-          "url": "https://www.fda.gov/drugs/science-and-research-drugs/table-pharmacogenomic-biomarkers-drug-labeling",
+          "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=8baba4ea-2855-42fa-9bd9-5a7548d4cec3",
           "label": "FDA drug label / EMA record"
         }
       ]
@@ -179,11 +179,11 @@
     {
       "id": "therapy:Lenvatinib",
       "category": "mainstream",
-      "text": "Lenvatinib: a drug named on the FDA label in this snapshot. Approved for a use named on the FDA label. Authorised in Europe since 2015.",
+      "text": "Lenvatinib (Lenvima): a drug that blocks a growth signal. Approved for thyroid cancer. Authorised in Europe since 2015.",
       "sources": [
         {
           "id": "therapy:MSI-H-dMMR:Lenvatinib",
-          "url": "https://www.fda.gov/drugs/science-and-research-drugs/table-pharmacogenomic-biomarkers-drug-labeling",
+          "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=f4bedd21-efde-44c6-9d9c-b48b78d7ed1e",
           "label": "FDA drug label / EMA record"
         }
       ]
@@ -209,18 +209,6 @@
           "id": "therapy:MSI-H-dMMR:Pembrolizumab",
           "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=9333c79b-d487-4538-a9f0-71b91a02b287",
           "label": "FDA drug label / EMA record"
-        }
-      ]
-    },
-    {
-      "id": "trial:NCT03026140",
-      "category": "trials",
-      "text": "NCT03026140: Neoadjuvant Immune Checkpoint Inhibition and Novel IO Combinations in Early-stage Colon Cancer. A recruiting study (phase 2). Sites in 1 country.",
-      "sources": [
-        {
-          "id": "trial:NCT03026140",
-          "url": "https://clinicaltrials.gov/study/NCT03026140",
-          "label": "ClinicalTrials.gov"
         }
       ]
     },
@@ -585,6 +573,18 @@
       ]
     },
     {
+      "id": "trial:NCT07270666",
+      "category": "trials",
+      "text": "NCT07270666: ctDNA Testing to Inform Standard-of-Care Treatment Decisions in People With Endometrial Cancer. A recruiting study (NA). Sites in 1 country.",
+      "sources": [
+        {
+          "id": "trial:NCT07270666",
+          "url": "https://clinicaltrials.gov/study/NCT07270666",
+          "label": "ClinicalTrials.gov"
+        }
+      ]
+    },
+    {
       "id": "trial:NCT07274657",
       "category": "trials",
       "text": "NCT07274657: Superb Microvascular Imaging (SMI) and Two-Dimensional Endoscopic Ultrasound Guided Shear Wave Elastography (2D-SWE-EUS) in…. A recruiting study (NA). Sites in 1 country.",
@@ -611,7 +611,7 @@
     {
       "id": "trial:NCT07403721",
       "category": "trials",
-      "text": "NCT07403721: AMG 436 as Monotherapy and Combination Therapy in Participants With MSI-H/dMMR Solid Tumors. A recruiting study (phase 1). Sites in 10 countries.",
+      "text": "NCT07403721: AMG 436 as Monotherapy and Combination Therapy in Participants With MSI-H/dMMR Solid Tumors. A recruiting study (phase 1). Sites in 11 countries.",
       "sources": [
         {
           "id": "trial:NCT07403721",

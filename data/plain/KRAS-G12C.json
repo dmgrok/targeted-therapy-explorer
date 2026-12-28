@@ -1,7 +1,7 @@
 {
   "biomarker_id": "KRAS-G12C",
-  "generated_at": "2026-12-20T12:22:08+01:00",
-  "source_hash": "c32887a3fb72fb84b69307ad6e338606fed35da20b319f6b11275d0d86fbf1c8",
+  "generated_at": "2026-12-27T13:19:41+01:00",
+  "source_hash": "2ad74d0cfe91596f7313f9a42ace4346990fd7741117f61328771fe98ca9815f",
   "intro": {
     "what": [
       "KRAS G12C is a change in the KRAS gene, which belongs to a family of genes called RAS.",
@@ -700,18 +700,6 @@
         {
           "id": "trial:NCT07252739",
           "url": "https://clinicaltrials.gov/study/NCT07252739",
-          "label": "ClinicalTrials.gov"
-        }
-      ]
-    },
-    {
-      "id": "trial:NCT07286149",
-      "category": "trials",
-      "text": "NCT07286149: A Clinical Study of MK-1084 With Other Treatments for Non-small Cell Lung Cancer (MK-3475-01F). A recruiting study (phase 1 / phase 2). Sites in 11 countries.",
-      "sources": [
-        {
-          "id": "trial:NCT07286149",
-          "url": "https://clinicaltrials.gov/study/NCT07286149",
           "label": "ClinicalTrials.gov"
         }
       ]
